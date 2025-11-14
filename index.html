@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PACKTOSEAL™ - North East's Leading Packaging Machine Supplier</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="oldcss.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+   <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="logo.png" alt="PACKTOSEAL Logo">
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="products.html" class="nav-link">Products</a>
+                <a href="consumable.html" class="nav-link">Consumable Items</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="contact.html" class="nav-link">Contact Us</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Hero Section with Background Image -->
+    <!-- Hero Section -->
+<!-- Hero Section - SIMPLIFIED WITHOUT ANIMATIONS -->
+<section class="hero">
+    <div class="hero-content">
+        <div class="hero-logo">
+            <h1>PACKTOSEAL™</h1>
+        </div>
+        <p class="hero-tagline">North East's Leading Supplier of Packaging Machines and Comprehensive 360° Packaging Solutions for Your Business.</p>
+        <div class="hero-cta">
+            <a href="products.html" class="btn btn-primary">Explore Products</a>
+            <a href="contact.html" class="btn btn-secondary">Get Quote</a>
+        </div>
+    </div>
+</section>
+
+
+
+    <!-- Automatic Image Popup Gallery -->
+    <div id="imageModal" class="modal-gallery">
+        <div class="modal-content-gallery">
+            <span class="close-gallery">&times;</span>
+            <div class="modal-image-container">
+                <img id="modalImage" class="modal-img" src="" alt="">
+                <div class="image-counter">
+                    <span id="currentImage">1</span> / <span id="totalImages">4</span>
+                </div>
+            </div>
+            <div class="modal-navigation">
+                <button class="nav-btn prev-btn" onclick="changeImage(-1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="nav-btn next-btn" onclick="changeImage(1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            <div class="image-thumbnails">
+                <img class="thumbnail active" onclick="showImagePopup(0)" src="" alt="">
+                <img class="thumbnail" onclick="showImagePopup(1)" src="" alt="">
+                <img class="thumbnail" onclick="showImagePopup(2)" src="" alt="">
+                <img class="thumbnail" onclick="showImagePopup(3)" src="" alt="">
+            </div>
+            <!-- WhatsApp Button in Popup -->
+            <div class="popup-whatsapp">
+                <a href="https://wa.me/917043738023?text=Hello! I saw your facilities and I'm interested in PACKTOSEAL packaging solutions"
+                    class="btn btn-whatsapp btn-large" target="_blank">
+                    <i class="fab fa-whatsapp"></i> Get Quote Now
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Featured Products Section -->
+    <section id="products" class="featured-products">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Products</h2>
+                <p>Discover our range of high-quality packaging machinery designed for efficiency and reliability</p>
+            </div>
+
+            <div class="products-grid">
+                <!-- Product 1: VFFS Particulate Filler Machine -->
+                <div class="product-card" data-aos="fade-up">
+                    <div class="product-images">
+                        <img src="images/VFFS PARTICLE FILLER MACHINE.jpeg" alt="VFFS Particulate Filler Machine"
+                            class="product-img">
+                        <div class="video-section">
+                            <a href="https://youtube.com/watch?v=example1" target="_blank" class="video-link">
+                                <i class="fab fa-youtube"></i> Watch Demo
+                            </a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>VFFS Particulate Filler Machine</h3>
+                        <p>High-speed vertical form-fill-seal machine designed for particulate products. Features
+                            excellent reliability with 30 pouches/min speed, 40kg hopper capacity, and ±2% accuracy for
+                            consistent packaging results.</p>
+                        <ul class="product-specs">
+                            <li><i class="fas fa-check"></i> Speed: 30 pouches/min</li>
+                            <li><i class="fas fa-check"></i> Hopper: 40 kg capacity</li>
+                            <li><i class="fas fa-check"></i> Accuracy: ±2%</li>
+                            <li><i class="fas fa-check"></i> Suitable for granules, seeds, pulses</li>
+                        </ul>
+                        <div class="product-actions">
+                            <a href="https://wa.me/917043738023?text=I need details about VFFS Particulate Filler Machine"
+                                class="btn btn-whatsapp" target="_blank">
+                                <i class="fab fa-whatsapp"></i> WhatsApp Inquiry
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2: Semi Automatic Powder Filling Machine -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="product-images">
+                        <img src="images/SEMI AUTOMATIC POWDER FILLING MACHINE (AUGER FILLER).webp"
+                            alt="Semi Automatic Powder Filling Machine" class="product-img">
+                        <div class="video-section">
+                            <a href="https://youtube.com/watch?v=example2" target="_blank" class="video-link">
+                                <i class="fab fa-youtube"></i> Watch Demo
+                            </a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Semi Automatic Powder Filling Machine (Auger Filler)</h3>
+                        <p>Compact semi-automatic auger filler perfect for powder products. MS body with powder coating
+                            and SS-304 contact parts ensure hygiene and durability. Ideal for medium-scale operations.
+                        </p>
+                        <ul class="product-specs">
+                            <li><i class="fas fa-check"></i> Speed: 5-20 pouches/min</li>
+                            <li><i class="fas fa-check"></i> Hopper: 40 kg capacity</li>
+                            <li><i class="fas fa-check"></i> Semi-automatic operation</li>
+                            <li><i class="fas fa-check"></i> SS-304 contact parts</li>
+                        </ul>
+                        <div class="product-actions">
+                            <a href="https://wa.me/917043738023?text=I need details about Semi Automatic Powder Filling Machine"
+                                class="btn btn-whatsapp" target="_blank">
+                                <i class="fab fa-whatsapp"></i> WhatsApp Inquiry
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3: VFFS Powder Filling Machine -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="product-images">
+                        <img src="images/VFFS POWDER FILLING MACHINE (AUGER FILLER).jpg"
+                            alt="VFFS Powder Filling Machine" class="product-img">
+                        <div class="video-section">
+                            <a href="https://youtube.com/watch?v=example3" target="_blank" class="video-link">
+                                <i class="fab fa-youtube"></i> Watch Demo
+                            </a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>VFFS Powder Filling Machine (Auger Filler)</h3>
+                        <p>Heavy-duty industrial VFFS machine with auger filler system. Up to 30 pouches/min capacity,
+                            suitable for laminated films. Perfect for high-volume powder packaging operations.</p>
+                        <ul class="product-specs">
+                            <li><i class="fas fa-check"></i> Speed: Up to 30 pouches/min</li>
+                            <li><i class="fas fa-check"></i> Laminated film compatible</li>
+                            <li><i class="fas fa-check"></i> Heavy-duty construction</li>
+                            <li><i class="fas fa-check"></i> Industrial-grade performance</li>
+                        </ul>
+                        <div class="product-actions">
+                            <a href="https://wa.me/917043738023?text=I need details about VFFS Powder Filling Machine"
+                                class="btn btn-whatsapp" target="_blank">
+                                <i class="fab fa-whatsapp"></i> WhatsApp Inquiry
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4: Table Top Powder Filling Machine -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="product-images">
+                        <img src="images/TABLE TOP POWDER FILLING MACHINE (AUGER FILLER).webp"
+                            alt="Table Top Powder Filling Machine" class="product-img">
+                        <div class="video-section">
+                            <a href="https://youtube.com/watch?v=example4" target="_blank" class="video-link">
+                                <i class="fab fa-youtube"></i> Watch Demo
+                            </a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Table Top Powder Filling Machine (Auger Filler)</h3>
+                        <p>Compact table-top auger filler designed for startups and laboratories. Small footprint with
+                            8kg hopper capacity, delivering accurate and consistent powder filling for small-scale
+                            operations.</p>
+                        <ul class="product-specs">
+                            <li><i class="fas fa-check"></i> Compact tabletop design</li>
+                            <li><i class="fas fa-check"></i> Hopper: 8 kg capacity</li>
+                            <li><i class="fas fa-check"></i> Perfect for startups & labs</li>
+                            <li><i class="fas fa-check"></i> High accuracy filling</li>
+                        </ul>
+                        <div class="product-actions">
+                            <a href="https://wa.me/917043738023?text=I need details about Table Top Powder Filling Machine"
+                                class="btn btn-whatsapp" target="_blank">
+                                <i class="fab fa-whatsapp"></i> WhatsApp Inquiry
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5: Granules Weighing Machine -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="product-images">
+                        <img src="images/Granules-Weighing-Machine-999gm.jpg" alt="Granules Weighing Machine"
+                            class="product-img">
+                        <div class="video-section">
+                            <a href="https://youtube.com/watch?v=example5" target="_blank" class="video-link">
+                                <i class="fab fa-youtube"></i> Watch Demo
+                            </a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Granules Weighing Machine (500gm/1kg/3kg/5kg models)</h3>
+                        <p>Stainless steel construction weighing machines available in multiple capacity models. Fast
+                            and precise granule packing with excellent build quality and consistent performance across
+                            all variants.</p>
+                        <ul class="product-specs">
+                            <li><i class="fas fa-check"></i> Models: 500gm, 1kg, 3kg, 5kg</li>
+                            <li><i class="fas fa-check"></i> SS-304 construction</li>
+                            <li><i class="fas fa-check"></i> Fast & precise weighing</li>
+                            <li><i class="fas fa-check"></i> Multiple capacity options</li>
+                        </ul>
+                        <div class="product-actions">
+                            <a href="https://wa.me/917043738023?text=I need details about Granules Weighing Machine"
+                                class="btn btn-whatsapp" target="_blank">
+                                <i class="fab fa-whatsapp"></i> WhatsApp Inquiry
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6: Double Head Granules Weighing Machine -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="product-images">
+                        <img src="images/GRANULES WEIGHING MACHINE MODEL5KG.jpg"
+                            alt="Double Head Granules Weighing Machine" class="product-img">
+                        <div class="video-section">
+                            <a href="https://youtube.com/watch?v=example6" target="_blank" class="video-link">
+                                <i class="fab fa-youtube"></i> Watch Demo
+                            </a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Double Head Granules Weighing Machine (500gm)</h3>
+                        <p>Dual-head weighing system designed for enhanced efficiency and productivity. Delivers 10-12
+                            pouches/min with precise weighing accuracy, perfect for medium to high-volume granule
+                            packaging operations.</p>
+                        <ul class="product-specs">
+                            <li><i class="fas fa-check"></i> Dual-head system</li>
+                            <li><i class="fas fa-check"></i> Speed: 10-12 pouches/min</li>
+                            <li><i class="fas fa-check"></i> Enhanced efficiency</li>
+                            <li><i class="fas fa-check"></i> 500gm capacity per head</li>
+                        </ul>
+                        <div class="product-actions">
+                            <a href="https://wa.me/917043738023?text=I need details about Double Head Granules Weighing Machine"
+                                class="btn btn-whatsapp" target="_blank">
+                                <i class="fab fa-whatsapp"></i> WhatsApp Inquiry
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="view-all-section">
+                <a href="products.html" class="btn btn-primary btn-large">
+                    <i class="fas fa-th-large"></i> View All Products
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose-us">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose PACKTOSEAL™?</h2>
+                <p>Leading packaging solutions with proven expertise</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card" data-aos="fade-up">
+                    <div class="feature-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Quality Assurance</h3>
+                    <p>ISO certified machines with rigorous quality control</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Round-the-clock technical support and service</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3>Fast Delivery</h3>
+                    <p>Quick installation and commissioning services</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Customization</h3>
+                    <p>Tailored solutions for specific industry needs</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="logo.png" alt="PACKTOSEAL Logo">
+                    </div>
+                    <p>North East's Leading Supplier of Packaging Machines and Comprehensive 360° Packaging Solutions
+                        for Your Business.</p>
+                    <div class="social-links">
+                        <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> +91 6003593460</p>
+                        <p><i class="fas fa-envelope"></i>contact@pactoseal.com</p>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Location</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Bir Chilarai Path, Borpara,Ward No.3,Bongaigaon-783380(Assam)</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 PACKTOSEAL™. All rights reserved. | Developed By Junak Digital Dynamics</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/917043738023?text=Hello! I'm interested in PACKTOSEAL packaging solutions"
+        class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/three@0.162.0/build/three.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+        // Automatic Image Gallery Popup
+        let currentImageIndex = 0;
+        const galleryImages = [
+            {
+                src: 'images/popup1.jpg',
+                alt: 'PACKTOSEAL Manufacturing Facility'
+            },
+            {
+                src: 'images/popup2.jpg',
+                alt: 'Quality Control Department'
+            },
+            {
+                src: 'images/popup3.jpg',
+                alt: 'Research & Development Lab'
+            },
+            {
+                src: 'images/popup4.jpg',
+                alt: 'Packaging Solutions Showcase'
+            }
+        ];
+
+        // Auto-show popup after page loads
+        function showAutoGallery() {
+            const modal = document.getElementById('imageModal');
+            const modalImg = document.getElementById('modalImage');
+            const thumbnails = document.querySelectorAll('.thumbnail');
+
+            // Set up images
+            modalImg.src = galleryImages[0].src;
+            modalImg.alt = galleryImages[0].alt;
+
+            // Set up thumbnails
+            thumbnails.forEach((thumb, index) => {
+                thumb.src = galleryImages[index].src;
+                thumb.alt = galleryImages[index].alt;
+            });
+
+            // Update counter
+            document.getElementById('currentImage').textContent = 1;
+            document.getElementById('totalImages').textContent = galleryImages.length;
+
+            // Reset to first image
+            currentImageIndex = 0;
+            updateActiveStates();
+
+            // Show modal
+            modal.style.display = 'block';
+            document.body.style.overflow = 'hidden';
+
+            // Auto-advance images every 4 seconds
+            startAutoSlideshow();
+        }
+
+        // Auto slideshow functionality
+        let slideshowInterval;
+        function startAutoSlideshow() {
+            slideshowInterval = setInterval(() => {
+                changeImage(1);
+            }, 4000); // Change image every 4 seconds
+        }
+
+        function stopAutoSlideshow() {
+            if (slideshowInterval) {
+                clearInterval(slideshowInterval);
+            }
+        }
+
+        function closeGallery() {
+            const modal = document.getElementById('imageModal');
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+            stopAutoSlideshow();
+        }
+
+        function showImagePopup(index) {
+            currentImageIndex = index;
+            updateImage();
+            stopAutoSlideshow(); // Stop auto slideshow when user manually navigates
+        }
+
+        function changeImage(direction) {
+            currentImageIndex += direction;
+
+            // Loop around
+            if (currentImageIndex < 0) {
+                currentImageIndex = galleryImages.length - 1;
+            } else if (currentImageIndex >= galleryImages.length) {
+                currentImageIndex = 0;
+            }
+
+            updateImage();
+        }
+
+        function updateImage() {
+            const modalImg = document.getElementById('modalImage');
+
+            modalImg.src = galleryImages[currentImageIndex].src;
+            modalImg.alt = galleryImages[currentImageIndex].alt;
+
+            document.getElementById('currentImage').textContent = currentImageIndex + 1;
+
+            updateActiveStates();
+        }
+
+        function updateActiveStates() {
+            const thumbnails = document.querySelectorAll('.thumbnail');
+            thumbnails.forEach((thumb, index) => {
+                if (index === currentImageIndex) {
+                    thumb.classList.add('active');
+                } else {
+                    thumb.classList.remove('active');
+                }
+            });
+        }
+
+        // Event Listeners
+        document.addEventListener('DOMContentLoaded', function () {
+            const modal = document.getElementById('imageModal');
+            const closeBtn = document.querySelector('.close-gallery');
+
+            // Auto-show popup after 3 seconds
+            setTimeout(() => {
+                showAutoGallery();
+            }, 3000);
+
+            // Close modal events
+            if (closeBtn) {
+                closeBtn.addEventListener('click', closeGallery);
+            }
+
+            // Close when clicking outside the image
+            if (modal) {
+                modal.addEventListener('click', function (event) {
+                    if (event.target === modal) {
+                        closeGallery();
+                    }
+                });
+            }
+
+            // Manual navigation stops auto slideshow
+            const navButtons = document.querySelectorAll('.nav-btn');
+            navButtons.forEach(btn => {
+                btn.addEventListener('click', stopAutoSlideshow);
+            });
+
+            // Keyboard navigation
+            document.addEventListener('keydown', function (event) {
+                if (modal && modal.style.display === 'block') {
+                    if (event.key === 'Escape') {
+                        closeGallery();
+                    } else if (event.key === 'ArrowLeft') {
+                        changeImage(-1);
+                        stopAutoSlideshow();
+                    } else if (event.key === 'ArrowRight') {
+                        changeImage(1);
+                        stopAutoSlideshow();
+                    }
+                }
+            });
+        });
+
+
+        const scene = new THREE.Scene();
+        const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
+        const renderer = new THREE.WebGLRenderer({ alpha: true });
+        renderer.setSize(window.innerWidth, window.innerHeight);
+        document.getElementById('hero-3d-bg').appendChild(renderer.domElement);
+
+        // Create spheres
+        let spheres = [];
+        for (let i = 0; i < 5; i++) {
+            const geometry = new THREE.SphereGeometry(Math.random() * 1 + 1.7, 32, 32);
+            const material = new THREE.MeshStandardMaterial({ color: 0xff6d36, transparent: true, opacity: 0.38 });
+            const sphere = new THREE.Mesh(geometry, material);
+            sphere.position.x = Math.random() * 8 - 4;
+            sphere.position.y = Math.random() * 6 - 3;
+            sphere.position.z = Math.random() * -3;
+            scene.add(sphere);
+            spheres.push(sphere);
+        }
+        scene.add(new THREE.AmbientLight(0xffffff, 1));
+        camera.position.z = 8;
+
+        function animate() {
+            requestAnimationFrame(animate);
+            spheres.forEach((sphere, i) => {
+                sphere.position.x += Math.sin(performance.now() / 2000 + i) * 0.002;
+                sphere.position.y += Math.cos(performance.now() / 3000 + i) * 0.002;
+            });
+            renderer.render(scene, camera);
+        }
+        animate();
+
+        window.addEventListener('resize', () => {
+            camera.aspect = window.innerWidth / window.innerHeight;
+            camera.updateProjectionMatrix();
+            renderer.setSize(window.innerWidth, window.innerHeight);
+        });
+    </script>
+</body>
+
+</html>

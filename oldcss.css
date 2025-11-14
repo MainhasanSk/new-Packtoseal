@@ -1,0 +1,41 @@
+/* FIXED: Product Images - Works for both index and products page */
+.product-card .product-images,
+.product-detail-card .product-images {
+    position: relative;
+    height: 300px;
+    overflow: hidden;
+    background: var(--gray-light);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-card .product-img,
+.product-detail-card .product-img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+    opacity: 1 !important;
+    position: static !important;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.product-card .product-img:hover,
+.product-detail-card .product-img:hover {
+    transform: scale(1.05);
+}
+
+/* Hide gallery dots for single images */
+.product-detail-card .image-dots {
+    display: none !important;
+}
+
+.product-detail-card .image-gallery {
+    width: 100% !important;
+    height: 100% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
